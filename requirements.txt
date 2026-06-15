@@ -1,0 +1,24 @@
+streamlit # frontend framework to build the web application
+# Utilitites 
+numpy
+pandas
+
+# FACE RECOGNITION
+scikit-learn
+dlib-bin # design to help the square shape on face recognition
+git+https://github.com/ageitgey/face_recognition_models
+setuptools<70.0.0
+
+
+supabase # free database to use 
+bcrypt # use to don't leak store password in plain text the password convert in to hash password
+# gyan123 = dfghjklkjhgfdsdfghj
+
+
+segno # help to generate QR code for the user to scan and login to the system
+pillow # use to process the image in python
+
+
+
+librosa # use to process the audio in python
+resemblyzer # use to extract the voice print from the audio file and convert it into a vector for the machine learning model to process 
